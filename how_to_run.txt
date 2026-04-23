@@ -1,0 +1,19 @@
+Job Scrape:
+
+cd to ".\Craiglist_Outreach\Craiglist_Job_Scrape"
+
+python app.py
+
+
+
+Personalized Outreach:
+
+cd ".\Craiglist_Outreach\Personalized_Outreach"
+
+
+python outreach_app.py
+
+
+paste API Key in GUI
+
+load a job scraped results sheet

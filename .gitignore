@@ -1,0 +1,20 @@
+# Credentials and config with secrets
+Personalized_Outreach/config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Output files
+Craiglist_Job_Scrape/results/
+
+# Claude settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
